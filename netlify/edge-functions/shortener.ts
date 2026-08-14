@@ -27,7 +27,7 @@ export default async (request: Request, context: Context) => {
   try {
     // Eventual consistency: reads come from the edge cache, with up to ~60s
     // of drift after a write. Fine for links you mint and then share.
-    const store = getStore({ name: STORE, consistency: "eventual" });
+    const store = getStore(STORE);
     target = await store.get(code, { type: "text" });
   } catch (err) {
     // Store unreachable or misconfigured. Do not turn an infrastructure
