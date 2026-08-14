@@ -1,0 +1,7 @@
+{
+  "name": "nagraj-dot-net",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^10.7.13"
+  }
+}
